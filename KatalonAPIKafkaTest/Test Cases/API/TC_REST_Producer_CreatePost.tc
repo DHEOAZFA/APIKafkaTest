@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Test case: Katalon bertindak sebagai producer, mengirim data via POST ke REST API</description>
+   <name>TC_REST_Producer_CreatePost</name>
+   <tag></tag>
+   <testCaseGuid>3dbaa46f-80a8-459c-88b8-d1e33e2d0228</testCaseGuid>
+</TestCaseEntity>

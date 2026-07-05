@@ -1,0 +1,6 @@
+Reports/
+.settings/
+.metadata/
+*.log
+.classpath
+.project

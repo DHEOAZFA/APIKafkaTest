@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Test case: Katalon bertindak sebagai consumer topic Kafka</description>
+   <name>TC_Kafka_ConsumeMessage</name>
+   <tag></tag>
+   <testCaseGuid>aa91401a-ce77-4748-9917-fa7f33a38a8c</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ProjectEntity>
+   <description></description>
+   <name>KatalonAPIKafkaTest</name>
+   <tag></tag>
+   <version>1.0.0</version>
+   <isLocked>false</isLocked>
+   <isSameGeneratedScriptsFolder>true</isSameGeneratedScriptsFolder>
+   <numberOfWords>0</numberOfWords>
+   <projectVersion>1.0.0</projectVersion>
+   <requireEncryptionForSensitiveData>false</requireEncryptionForSensitiveData>
+   <uuid>08f6ff63-a43b-4324-831a-39d3d30e3740</uuid>
+</ProjectEntity>

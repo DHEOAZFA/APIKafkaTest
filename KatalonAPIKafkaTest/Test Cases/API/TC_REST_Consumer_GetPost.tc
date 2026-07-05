@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Test case: Katalon bertindak sebagai consumer, mengambil data via GET dari REST API</description>
+   <name>TC_REST_Consumer_GetPost</name>
+   <tag></tag>
+   <testCaseGuid>74d4ea5f-b1bc-43c6-be7c-671837933e20</testCaseGuid>
+</TestCaseEntity>

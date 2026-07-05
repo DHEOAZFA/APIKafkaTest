@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebServiceRequestEntity>
+   <description></description>
+   <name>Get_Post</name>
+   <tag></tag>
+   <elementGuidId>aa28f3c3-dbce-4df8-a8d0-03ae804092fe</elementGuidId>
+   <httpBody></httpBody>
+   <httpBodyContent></httpBodyContent>
+   <httpBodyTablePairs/>
+   <httpHeaderProperties/>
+   <restRequestMethod>GET</restRequestMethod>
+   <restUrl>https://jsonplaceholder.typicode.com/posts/1</restUrl>
+   <serviceType>REST</serviceType>
+   <soapBody></soapBody>
+   <variables/>
+   <wsdlAddress></wsdlAddress>
+   <wsdlOperationName></wsdlOperationName>
+   <xmlBodyContent></xmlBodyContent>
+</WebServiceRequestEntity>
